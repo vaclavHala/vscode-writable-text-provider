@@ -1,0 +1,19 @@
+{
+  "name": "vscode-writable-text-provider",
+  "description": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [{
+      "command": "vscode-writable-text-provider.helloWorld",
+      "title": "Hello World"
+    }]
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.90.0",
+    "@types/node": "20.x"
+  }
+}
